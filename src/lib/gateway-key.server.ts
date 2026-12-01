@@ -1,0 +1,1 @@
+export const gatewayKeySha256 = "fb47b2b52d4719e5c9c14ba43d39635777061fb8ddd41be1879acdff3ccc9bf0";
